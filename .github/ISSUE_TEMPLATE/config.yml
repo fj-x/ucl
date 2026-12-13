@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How we work (Confluence)
+    url: https://ucl-tech-mentorship.atlassian.net/wiki/spaces/UCL/pages/196875
+    about: Our team rules, including how we write tickets.
